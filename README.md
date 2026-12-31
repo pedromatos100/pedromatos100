@@ -1,60 +1,47 @@
-<h1 align="center">Hi 👋, I'm Pedro Matos</h1>
+# Pedro Matos
+**Analista de Dados · Fortaleza, CE**  
+[LinkedIn](https://www.linkedin.com/in/mmatos-pedro) · [Projetos de BI](#projetos) · [English](#english)
 
-I'm a **Data Analyst** with a background in **Computer Science** and hands-on experience in **Power BI, SQL, Python, and process automation**. I work on building data pipelines, developing KPIs, creating dashboards, and optimizing data workflows to support data-driven decision-making.
+Trabalho na equipe E2E B2C da Enel Brasil. Uso dados de atendimento para investigar atrasos, acompanhar a satisfação dos clientes e ajudar as equipes a priorizar ordens de serviço.
 
-* 🔭 Currently working with **Data Analytics, ETL/ELT, Data Pipelines, and Automation**
-* 📊 Experience with **Power BI, DAX, Power Query (M), SQL (PostgreSQL, Amazon Redshift), Python (Pandas, Matplotlib, Selenium), Power Automate, and KNIME**
-* ⚙️ Building and automating **data pipelines, reporting workflows, and business processes**
-* 🌱 Currently expanding my skills in **Data Engineering, dbt, Databricks, and Predictive Analytics**
-* 💬 Ask me about **Data Analytics, Business Intelligence, Dashboards, Automation, Python, SQL, and Data Pipelines**
-* 📫 Reach me at **[pedromatos26@hotmail.com](mailto:pedromatos26@hotmail.com)**
+## Da rotina manual à automação
 
----
+Fui responsável por **automatizar todos os relatórios da equipe E2E B2C**. Antes, cada relatório exigia preparação manual. A automação reduziu o tempo de entrega e o risco de erros, dando à equipe mais tempo para investigar os resultados.
 
-## 🌐 Connect with Me
+## Projetos
 
-<a href="https://www.linkedin.com/in/mmatos-pedro/" target="_blank">
- <img width="48" height="48" src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn"/>
-</a>
+Estudos de caso com dados fictícios, painéis interativos e consultas SQL.
 
----
+Projeto | Pergunta de negócio
+--- | ---
+[**Ordens**](https://github.com/pedromatos100/ordens-no-prazo) | As ordens estão dentro do prazo?
+[**Atendimento**](https://github.com/pedromatos100/atendimento-por-canal) | Qual é a demanda de atendimento?
+[**Reclamações**](https://github.com/pedromatos100/reclamacoes-procedencia) | Quantas reclamações são procedentes?
+[**Satisfação**](https://github.com/pedromatos100/satisfacao-csat) | Como evolui a satisfação do cliente?
+[**Produção**](https://github.com/pedromatos100/fila-de-producao) | Onde a fila exige atenção?
 
-## 🛠️ Tools & Technologies
+## Como analiso os dados
 
-<div align="left">
+**As ordens estão sendo concluídas dentro do prazo?** Em um exemplo fictício, a taxa passou de **79,5%** no primeiro trimestre para **91,6%** no segundo. O volume aumentou de 400 para 500 ordens, enquanto os atrasos caíram de 82 para 42.
 
-<img width="48" height="48" src="https://img.icons8.com/color/48/python--v1.png" alt="Python"/>
-<img width="48" height="48" src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI"/>
-<img width="48" height="48" src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-postgre-sql-a-free-and-open-source-relational-database-management-system-logo-color-tal-revivo.png" alt="PostgreSQL"/>
-<img width="48" height="48" src="https://img.icons8.com/color/48/amazon-web-services.png" alt="AWS"/>
-<img width="48" height="48" src="https://img.icons8.com/color/48/ms-excel.png" alt="Excel"/>
-<img width="48" height="48" src="https://img.icons8.com/fluency/48/microsoft-power-automate-2020.png" alt="Power Automate"/>
-<img width="48" height="48" src="https://images.icon-icons.com/2699/PNG/512/databricks_logo_icon_170295.png" alt="Databricks" title="Databricks"/>
-<img width="48" height="48" src="https://logowik.com/content/uploads/images/knime1686.logowik.com.webp" alt="KNIME"/>
-<img width="48" height="48" src="https://img.icons8.com/color/48/my-sql.png" alt="MySQL"/>
-<img width="48" height="48" src="https://img.icons8.com/color/48/selenium-test-automation.png" alt="Selenium"/>
-<img width="48" height="48" src="https://img.icons8.com/color/48/microsoft-sharepoint-2019.png" alt="SharePoint"/>
-<img width="48" height="48" src="https://img.icons8.com/color/48/figma--v1.png" alt="Figma"/>
-<img width="48" height="48" src="https://img.icons8.com/fluency/48/canva.png" alt="Canva"/>
+Para comparar os trimestres, divido o total de ordens no prazo pelo total de ordens concluídas com prazo conhecido. Assim, cada ordem tem o mesmo peso, mesmo quando o volume mensal varia.
 
-</div>
+[Ver a consulta SQL e os dados de exemplo](./ordens.sql)
 
----
+## Ferramentas que uso
 
-## 📁 Featured Projects
+| Etapa | Ferramentas e aplicações |
+| --- | --- |
+| Integração | SQL, Python e pandas para combinar dados de sistemas como SAP e Salesforce |
+| Modelagem e análise | Power Query, DAX e Power BI para definir indicadores e comparar períodos |
+| Automação | Python e Power Automate para automatizar rotinas de relatórios. Experiência com workflows no KNIME |
 
-🔹 **Installment Funnel – KPI Dashboard**
-🔹 **Real-Time Operations Monitoring – Retail Stores**
-🔹 **Amazon Redshift + Python Data Automation**
-🔹 **Business Rules Automation with Generative AI**
-🔹 **Power BI Dashboards – Operational & Business KPIs**
+Tenho formação em Ciência da Computação e Ciências Contábeis. Atualmente, aprofundo meus conhecimentos em dbt e Databricks.
 
----
+## English
 
-## 🎯 Current Focus
+**Data Analyst at Enel Brasil · Fortaleza, Brazil**
 
-I'm currently strengthening my skills in **Analytics Engineering and Data Engineering**, with a focus on **dbt, advanced SQL, data modeling, cloud data platforms, and scalable data pipelines**.
+I automated reporting for the entire E2E B2C team, reducing turnaround time and the risk of manual errors. I use SQL, Python and Power BI to track service deadlines, investigate delays and monitor customer satisfaction.
 
-My goal is to transform complex data into **reliable, automated, and actionable data products** that help businesses make better decisions.
-
-
+[SQL example with synthetic data](./ordens.sql) · [BI projects](#projetos) · [LinkedIn](https://www.linkedin.com/in/mmatos-pedro)
